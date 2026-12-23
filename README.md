@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm DC.
 
-<!--
-**onchaindc/onchaindc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · AI Systems · Blockchain Infrastructure**
 
-Here are some ideas to get you started:
+Building for a global, permissionless internet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work across software engineering, intelligent systems, and decentralized infrastructure — building technology that connects autonomous software with verifiable computation, open networks, and real-world services.
+
+## About
+
+- Academic background in **Applied Biology, Computer Science, and Artificial Intelligence**.
+- Focused on the engineering of **AI agents, distributed systems, and blockchain infrastructure**.
+- Interested in how intelligent software can interact with open networks, coordinate work, and act on verifiable information.
+- Drawn to difficult problems across systems architecture, cryptography, automation, and developer infrastructure.
+
+## Technical areas
+
+| Area | Focus |
+| --- | --- |
+| **AI & intelligent systems** | LLMs, agent systems, model evaluation, inference workflows |
+| **Software engineering** | Python, TypeScript, JavaScript, backend systems, APIs |
+| **Blockchain** | Smart contracts, EVM, dApps, on-chain infrastructure |
+| **Distributed systems** | Network architecture, coordination, verifiable computation |
+| **Developer infrastructure** | MCP, integrations, automation, tooling |
+
+## Current focus
+
+Building infrastructure for intelligent agents, verifiable computation, decentralized applications, and software that connects AI capabilities to real-world services.
+
+## Education
+
+- **B.Sc. Applied Biology**
+- **Computer Science**
+- **M.Sc. Artificial Intelligence**
+
+---
+
+Always learning. Always building.
